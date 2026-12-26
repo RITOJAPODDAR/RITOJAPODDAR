@@ -1,0 +1,45 @@
+<svg width="800" height="140" viewBox="0 0 800 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .wave {
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      animation: pulseWave 5s linear infinite;
+    }
+    .bar-1 { animation: bounce 1.8s ease-in-out infinite alternate; transform-origin: bottom; }
+    .bar-2 { animation: bounce 2.3s ease-in-out infinite alternate 0.2s; transform-origin: bottom; }
+    .bar-3 { animation: bounce 1.5s ease-in-out infinite alternate 0.4s; transform-origin: bottom; }
+    .bar-4 { animation: bounce 2.1s ease-in-out infinite alternate 0.6s; transform-origin: bottom; }
+    @keyframes pulseWave {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes bounce {
+      0% { transform: scaleY(0.35); opacity: 0.6; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+  </style>
+
+  
+  <rect width="800" height="140" rx="12" fill="#0d1117" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <line x1="20" y1="35" x2="780" y2="35" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="20" y1="70" x2="780" y2="70" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="20" y1="105" x2="780" y2="105" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+
+  
+  <text x="28" y="24" fill="#94a3b8" font-family="monospace" font-size="12" letter-spacing="1.5">LIVE TELEMETRY // RAW DATA -&gt; INSIGHTS</text>
+  <circle cx="765" cy="20" r="4" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <path d="M 20 95 Q 80 40, 140 85 T 260 65 T 380 90 T 500 50 T 620 80 T 740 45 L 780 60" stroke="#38bdf8" stroke-width="2.5" fill="none" class="wave" />
+
+  
+  <g transform="translate(60, 0)">
+    <rect x="0" y="70" width="14" height="50" rx="3" fill="#00f2fe" class="bar-1" />
+    <rect x="24" y="55" width="14" height="65" rx="3" fill="#38bdf8" class="bar-2" />
+    <rect x="48" y="80" width="14" height="40" rx="3" fill="#818cf8" class="bar-3" />
+    <rect x="72" y="50" width="14" height="70" rx="3" fill="#c084fc" class="bar-4" />
+  </g>
+</svg>
