@@ -1,89 +1,173 @@
 <div align="center">
-  <img height="160" src="ai-artwork-video_4abe1e02-7acf-4569-b53f-d6ae77580814 (1).gif" alt="Hero Banner" />
+
+<img src="assets/chroma-hero.svg" width="100%" alt="CHROMA — Ritoja Poddar's animated digital identity">
+
+<br>
+
+<a href="https://www.linkedin.com/in/ritoja-poddar-16r/"><img src="https://img.shields.io/badge/LINKEDIN-connect-123C38?style=for-the-badge&logo=linkedin&logoColor=55D6B2"></a>
+<a href="https://leetcode.com/u/RITOJA_PODDAR/"><img src="https://img.shields.io/badge/LEETCODE-explore-67232D?style=for-the-badge&logo=leetcode&logoColor=FF6876"></a>
+<a href="https://medium.com/@poddarritoja"><img src="https://img.shields.io/badge/MEDIUM-read-123C38?style=for-the-badge&logo=medium&logoColor=55D6B2"></a>
+
 </div>
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Munching+raw+data+%F0%9F%A7%AE+-%3E+Serving+digestible+insights+%F0%9F%A7%A0;Data+%26+AI+Enthusiast+%F0%9F%93%88+%7C+Lifelong+Learner+%F0%9F%8F%86;Build+with+purpose.+Learn+with+intention." alt="Typing SVG" />
-</h2>
+<details open>
+<summary><b>⌁ OPEN THE CONSOLE — WHO IS RITOJA?</b></summary>
 
-<!-- Flying Robot Fairies Divider -->
-<p align="center">
-  <img src="./assets/fairy-divider.svg" alt="Robot Fairies Divider" width="100%" />
-</p>
+```text
+┌─ CHROMA / IDENTITY CONSOLE ──────────────────────────────┐
+│  operator  : Ritoja Poddar                              │
+│  current   : Associate, Genpact                         │
+│  focus     : Data Analytics · Business Intelligence      │
+│  foundation: Computer Science, KIIT University          │
+│  objective : turn complex information into clear action │
+│  principle : less noise. more signal.                    │
+└─────────────────────────────────────────────────────────┘
+```
 
-<!-- Live-Style Moving Graph -->
-<p align="center">
-  <img src="./assets/moving-graph.svg" alt="Live Data Telemetry Graph" width="100%" />
-</p>
+I'm a Computer Science graduate interested in the space where data, business questions and technology meet. My experience spans data analytics, business operations and software development. I enjoy investigating patterns, building useful tools and translating technical work into practical outcomes.
 
-### 🧚‍♀️ About Me
-- 💼 **Associate at Genpact**
-- 🎓 **Computer Science graduate** (KIIT University), passionate about data-driven solutions and automation.
-- 💡 Experience in **full-stack dev**, **data analytics**, and **AI/ML**.
-- 📈 Focused on building meaningful projects that simplify real-world problems.
-- ✨ Motto: *“Build with purpose. Learn with intention.”*
+</details>
 
-<p align="center">
-  <img src="./assets/fairy-divider.svg" alt="Robot Fairies Divider" width="100%" />
-</p>
+---
 
-### 🔧 Technical Arsenal
+## ◉ SIGNAL MAP / THE TOOLKIT
+
+| DATA & BI | SOFTWARE & DEVELOPMENT | AI / CLOUD / TOOLS |
+|:--|:--|:--|
+| Python · SQL | Java · JavaScript | TensorFlow |
+| Pandas · NumPy | React · Django | AWS · Azure |
+| Power BI · DAX · Excel | Spring · JDBC | Git · GitHub |
+| Seaborn | HTML · CSS | Generative AI |
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,django,spring,mysql,html,css,git,github,aws,azure,tensorflow&theme=dark" alt="Technology icons">
+</div>
+
+---
+
+## ◈ PROJECT LAB / EXPLORE THE BUILDS
+
+*Eight repositories. Different problem spaces. One curious mind.*
+
+### 01 / DATA INTELLIGENCE
+
+<details>
+<summary><b>▸ Interactive Sales Analytics Dashboard</b> — Business Intelligence</summary>
+
+An interactive sales analytics project focused on turning business data into a dashboard experience.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/interactive-sales-analytics-dashboard)
+
+</details>
+
+<details>
+<summary><b>▸ Data Analytics on Superstore Data</b> — Exploratory & Business Analytics</summary>
+
+A data analytics project exploring the Superstore dataset to uncover patterns and business insights.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/DATA-ANALYTICS-ON-SUPERSTORE-DATA)
+
+</details>
+
+### 02 / AI, MACHINE LEARNING & ALGORITHMS
+
+<details>
+<summary><b>▸ Message Notification Router AI</b> — Applied AI</summary>
+
+An AI-focused message notification routing project.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/Message-Notification-Router-AI)
+
+</details>
+
+<details>
+<summary><b>▸ Thyroid Classification Project</b> — Machine Learning</summary>
+
+A thyroid classification project using a machine learning / deep learning approach.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/Thyroid_Classification_Project)
+
+</details>
+
+<details>
+<summary><b>▸ AI-Powered Snake Game</b> — Search & Decision Algorithms</summary>
+
+A Snake Game implementation exploring BFS, DFS and Greedy Algorithm strategies.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/AI--Powered-Snake-Game-using-BFS-DFS-Greedy-Algorithm)
+
+</details>
+
+### 03 / SOFTWARE & WEB
+
+<details>
+<summary><b>▸ TieBreaker</b> — Application Development</summary>
+
+A software project focused on the TieBreaker application.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/TieBreaker)
+
+</details>
+
+<details>
+<summary><b>▸ Responsively App</b> — Web / Application Development</summary>
+
+A project in the web and application development space.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/responsively-app)
+
+</details>
+
+### 04 / SECURITY RESEARCH
+
+<details>
+<summary><b>▸ Quantum Threat Analysis</b> — Cybersecurity Research</summary>
+
+Security research exploring protocol threats and structured threat-modelling approaches.
+
+[↗ Open repository](https://github.com/RITOJAPODDAR/Quantum-Threat-Analysis)
+
+</details>
+
+---
+
+## ⌘ EXPERIENCE TRACE
+
+My professional experience spans data analytics, business operations, software engineering training and Trust & Safety operations — giving me a cross-functional perspective on technology and decision-making.
+
+---
+
+## ⟡ LIVE REPOSITORY TELEMETRY
+
 <div align="center">
 
-**Programming**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript) 
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r)
+<img src="https://github-readme-stats.vercel.app/api?username=RITOJAPODDAR&show_icons=true&hide_border=true&bg_color=0B1415&title_color=55D6B2&text_color=E8F2EF&icon_color=FF6876&include_all_commits=true" height="165" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RITOJAPODDAR&layout=compact&hide_border=true&bg_color=0B1415&title_color=55D6B2&text_color=E8F2EF" height="165" alt="Most used languages">
 
-**Data & Analytics**  
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql) 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi) 
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=flat-square&logo=pandas) 
-![Seaborn](https://img.shields.io/badge/Seaborn-018E8E?style=flat-square)
-
-**Web & Backend**  
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django) 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring) 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3) 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react)
-
-**Cloud & AI Tools**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws) 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow) 
-![Generative AI](https://img.shields.io/badge/Generative_AI-FFB116?style=flat-square)
-
-**Version Control**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+<img src="https://streak-stats.demolab.com?user=RITOJAPODDAR&theme=transparent&hide_border=true&ring=55D6B2&fire=FF6876&currStreakLabel=55D6B2&sideLabels=9AB7AE&dates=82958F" width="90%" alt="GitHub contribution streak">
 
 </div>
 
-<p align="center">
-  <img src="./assets/fairy-divider.svg" alt="Robot Fairies Divider" width="100%" />
-</p>
+### CONTRIBUTION SERPENT
 
-### 📂 Featured Projects *(Click to expand)*
+After enabling the workflow in this repository, this animation will be generated from your actual GitHub contribution history:
 
-<details>
-  <summary><b>🧠 Thyroid Disease Detection (CNN + TensorFlow)</b></summary>
-  <br>
-  <blockquote>Improved deep-learning model accuracy using targeted data augmentation techniques to classify thyroid conditions reliably.</blockquote>
-</details>
+<div align="center">
+<img src="https://raw.githubusercontent.com/RITOJAPODDAR/RITOJAPODDAR/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake generated by GitHub Actions">
+</div>
 
-<details>
-  <summary><b>🎮 AI-Powered Snake Game (Python)</b></summary>
-  <br>
-  <blockquote>Autonomous game agent comparing pathfinding efficiency across BFS, DFS, and greedy algorithms.</blockquote>
-</details>
+---
 
-<details>
-  <summary><b>🔐 Quantum Threat Analysis (STRIDE & PASTA)</b></summary>
-  <br>
-  <blockquote>Evaluated cryptographic and systemic vulnerabilities posed by quantum computing using structured threat-modeling frameworks.</blockquote>
-</details>
+## ⌁ CURRENT TRANSMISSION
 
-<p align="center">
-  <img src="./assets/fairy-divider.svg" alt="Robot Fairies Divider" width="100%" />
+- Deepening my practice in Data Analytics and Business Intelligence.
+- Exploring advanced SQL, Python workflows and data storytelling.
+- Building a stronger bridge between technical work and business needs.
+
+<div align="center">
+
+<img src="assets/chroma-footer.svg" width="100%" alt="Less noise. More signal.">
+
+**LESS NOISE. MORE SIGNAL.**
+
+</div>
