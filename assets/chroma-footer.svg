@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><linearGradient id="f"><stop stop-color="#102B29"/><stop offset=".65" stop-color="#153B35"/><stop offset="1" stop-color="#67232D"/></linearGradient></defs>
+<rect width="1200" height="150" rx="18" fill="#0B1415"/>
+<path d="M0 85 Q150 20 300 85 T600 85 T900 85 T1200 85" fill="none" stroke="url(#f)" stroke-width="5">
+<animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 85 Q150 20 300 85 T600 85 T900 85 T1200 85;M0 85 Q150 145 300 85 T600 85 T900 85 T1200 85;M0 85 Q150 20 300 85 T600 85 T900 85 T1200 85"/>
+</path>
+<text x="600" y="75" text-anchor="middle" fill="#DFF8EF" font-family="Arial,sans-serif" font-size="25" letter-spacing="6">LESS NOISE. MORE SIGNAL.</text>
+<text x="600" y="111" text-anchor="middle" fill="#55D6B2" font-family="monospace" font-size="12" letter-spacing="4">BUILT WITH CURIOSITY</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">CHROMA — Ritoja Poddar</title><desc id="desc">Animated crimson and sea-green signal waves around a personal technology identity.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071311"/><stop offset=".55" stop-color="#102B29"/><stop offset="1" stop-color="#251319"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#55D6B2" stop-opacity="0"/><stop offset=".45" stop-color="#55D6B2"/><stop offset="1" stop-color="#FF6876" stop-opacity=".15"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8CE8CE" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="22" fill="url(#bg)"/><rect width="1200" height="390" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2" filter="url(#glow)">
+ <path d="M-20 260 C120 180 160 330 300 250 S470 170 600 250 800 330 940 230 1100 180 1220 250"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M-20 260 C120 180 160 330 300 250 S470 170 600 250 800 330 940 230 1100 180 1220 250;M-20 230 C120 300 160 170 300 240 S470 330 600 230 800 160 940 260 1100 300 1220 220;M-20 260 C120 180 160 330 300 250 S470 170 600 250 800 330 940 230 1100 180 1220 250"/></path>
+ <path d="M-20 295 C120 215 170 350 310 285 S470 220 600 285 800 350 950 270 1100 230 1220 290" opacity=".55"><animate attributeName="d" dur="12s" repeatCount="indefinite" values="M-20 295 C120 215 170 350 310 285 S470 220 600 285 800 350 950 270 1100 230 1220 290;M-20 275 C120 350 170 220 310 275 S470 350 600 270 800 220 950 320 1100 200 1220 270;M-20 295 C120 215 170 350 310 285 S470 220 600 285 800 350 950 270 1100 230 1220 290"/></path>
+</g>
+<g fill="#55D6B2" opacity=".75"><circle cx="130" cy="78" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="1050" cy="95" r="3"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="930" cy="55" r="1.8"><animate attributeName="cy" values="55;67;55" dur="5s" repeatCount="indefinite"/></circle></g>
+<text x="76" y="90" fill="#55D6B2" font-family="monospace" font-size="15" letter-spacing="5">CHROMA / 01 — PERSONAL SYSTEM</text>
+<text x="72" y="174" fill="#F2F5F2" font-family="Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="1">RITOJA PODDAR</text>
+<text x="77" y="215" fill="#B8D8CE" font-family="monospace" font-size="19" letter-spacing="3">DATA  /  TECHNOLOGY  /  INTELLIGENCE</text>
+<rect x="77" y="252" width="12" height="12" rx="2" fill="#FF6876"><animate attributeName="opacity" values="1;.25;1" dur="1.2s" repeatCount="indefinite"/></rect>
+<text x="101" y="264" fill="#FF9BA3" font-family="monospace" font-size="16">LESS NOISE. MORE SIGNAL.</text>
+<text x="1110" y="350" text-anchor="end" fill="#6A9B8C" font-family="monospace" font-size="12">ANALYTICAL MIND / 2026</text>
+</svg>
