@@ -1,0 +1,84 @@
+<svg width="800" height="60" viewBox="0 0 800 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .line-glow {
+      stroke-dasharray: 800;
+      stroke-dashoffset: 800;
+      animation: drawLine 4s ease-in-out infinite alternate;
+    }
+    .fairy-1 {
+      animation: flyRight 6s ease-in-out infinite alternate;
+    }
+    .fairy-2 {
+      animation: flyLeft 7.5s ease-in-out infinite alternate;
+    }
+    .wing {
+      transform-origin: center;
+      animation: flutter 0.18s linear infinite alternate;
+    }
+    @keyframes drawLine {
+      0% { stroke-dashoffset: 800; opacity: 0.3; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes flyRight {
+      0% { transform: translate(20px, 30px); }
+      50% { transform: translate(380px, 14px); }
+      100% { transform: translate(740px, 30px); }
+    }
+    @keyframes flyLeft {
+      0% { transform: translate(740px, 30px); }
+      50% { transform: translate(400px, 46px); }
+      100% { transform: translate(30px, 28px); }
+    }
+    @keyframes flutter {
+      from { transform: scaleY(1); }
+      to { transform: scaleY(0.35); }
+    }
+  </style>
+
+  
+  <line x1="0" y1="30" x2="800" y2="30" stroke="url(#grad1)" stroke-width="2" class="line-glow" />
+  <line x1="0" y1="30" x2="800" y2="30" stroke="#1f2937" stroke-width="1" stroke-dasharray="4 6" />
+
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0" />
+      <stop offset="50%" stop-color="#4facfe" stop-opacity="1" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <g class="fairy-1">
+    <circle cx="0" cy="0" r="16" fill="url(#glowCyan)" />
+    
+    <path d="M -3 -2 L -14 -12 L -12 0 Z" fill="#7dd3fc" opacity="0.85" class="wing" />
+    <path d="M -3 2 L -14 12 L -12 0 Z" fill="#38bdf8" opacity="0.7" class="wing" />
+    
+    <rect x="-4" y="-5" width="9" height="10" rx="3" fill="#0f172a" stroke="#00f2fe" stroke-width="1.5" />
+    
+    <rect x="0" y="-2" width="4" height="2" rx="1" fill="#00f2fe" />
+    
+    <circle cx="-18" cy="-3" r="1.5" fill="#00f2fe" opacity="0.8" />
+    <circle cx="-26" cy="4" r="1" fill="#c084fc" opacity="0.6" />
+  </g>
+
+  
+  <g class="fairy-2">
+    <circle cx="0" cy="0" r="14" fill="url(#glowPurple)" />
+    
+    <path d="M 3 -2 L 13 -11 L 11 0 Z" fill="#e9d5ff" opacity="0.85" class="wing" />
+    <path d="M 3 2 L 13 11 L 11 0 Z" fill="#c084fc" opacity="0.7" class="wing" />
+    
+    <rect x="-5" y="-4" width="9" height="9" rx="3" fill="#0f172a" stroke="#c084fc" stroke-width="1.5" />
+    
+    <rect x="-4" y="-1" width="4" height="2" rx="1" fill="#e879f9" />
+  </g>
+</svg>
