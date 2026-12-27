@@ -1,173 +1,152 @@
+<!-- ==================== HEADER WAVE BANNER ==================== -->
 <div align="center">
-
-<img src="assets/chroma-hero.svg" width="100%" alt="CHROMA — Ritoja Poddar's animated digital identity">
-
-<br>
-
-<a href="https://www.linkedin.com/in/ritoja-poddar-16r/"><img src="https://img.shields.io/badge/LINKEDIN-connect-123C38?style=for-the-badge&logo=linkedin&logoColor=55D6B2"></a>
-<a href="https://leetcode.com/u/RITOJA_PODDAR/"><img src="https://img.shields.io/badge/LEETCODE-explore-67232D?style=for-the-badge&logo=leetcode&logoColor=FF6876"></a>
-<a href="https://medium.com/@poddarritoja"><img src="https://img.shields.io/badge/MEDIUM-read-123C38?style=for-the-badge&logo=medium&logoColor=55D6B2"></a>
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:8b0000,100:ff1744&height=230&section=header&text=RITOJA%20PODDAR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Associate%20%40%20Genpact%20%7C%20Transitioning%20to%20Data%20Analytics%20%26%20BI&descAlignY=62&descSize=19" alt="Banner" />
 </div>
+
+<!-- ==================== TYPING HEADLINE ==================== -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=900&color=FF1744&center=true&vCenter=true&width=780&height=45&lines=Trust+%26+Safety+Analytics+%40+Genpact;Ex-GET+(Java+Full+Stack)+%40+LTIMindtree;Aspiring+Data+Analyst+%26+BI+Engineer;Less+about+impressive+numbers.+More+about+useful+ones." alt="Typing SVG" />
+  </a>
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RITOJAPODDAR&label=PROFILE+VIEWS&color=ff1744&style=for-the-badge&labelColor=0b0b0e" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-0b0b0e?style=for-the-badge&logo=googlemaps&logoColor=ff1744" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open%20To-Data%20Analytics%20%26%20BI-ff1744?style=for-the-badge&labelColor=0b0b0e" alt="Open To Work"/>
+</p>
+
+<!-- ==================== SOCIAL & CODING LINKS ==================== -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/ritoja-poddar-16r/">
+    <img src="https://img.shields.io/badge/LinkedIn-0b0b0e?style=for-the-badge&logo=linkedin&logoColor=ff1744" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/RITOJA_PODDAR/">
+    <img src="https://img.shields.io/badge/LeetCode-0b0b0e?style=for-the-badge&logo=leetcode&logoColor=ff1744" alt="LeetCode"/>
+  </a>
+  <a href="https://medium.com/@poddarritoja">
+    <img src="https://img.shields.io/badge/Medium-0b0b0e?style=for-the-badge&logo=medium&logoColor=ff1744" alt="Medium"/>
+  </a>
+  <a href="https://www.duolingo.com/profile/RitojaPoddar">
+    <img src="https://img.shields.io/badge/Duolingo-0b0b0e?style=for-the-badge&logo=duolingo&logoColor=ff1744" alt="Duolingo"/>
+  </a>
+  <a href="mailto:poddarritoja@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0b0b0e?style=for-the-badge&logo=gmail&logoColor=ff1744" alt="Email"/>
+  </a>
+</p>
+
+<!-- Animated Ninja Shuriken Divider -->
+<p align="center">
+  <img src="./assets/cyber-ninja-divider.svg" width="100%" alt="Animated Shuriken Divider" />
+</p>
+
+<!-- ==================== ABOUT & MISSION ==================== -->
+## 🥷 About Me
+> *"I believe the most useful insights often begin with a simple question: **Why?** Why did a number change? Why does a pattern keep appearing? What are we overlooking?"*
+
+- **Current Role:** Process Associate — Trust & Safety Analytics @ **Genpact** (Oct 2025 – Present)
+- **Target Transition:** **Data Analyst / Business Intelligence / Data Science**
+- **Education:** B.Tech in Computer Science & Engineering, **KIIT University** (2021 – 2025)
+- **Upskilling:** Pursuing *Advanced Certification in Data Analytics* (**iHub Divya Sampark, IIT Roorkee & Intellipaat**)
+- **Languages:** English · German *(Learning on Duolingo!)*
+
+<p align="center">
+  <img src="./assets/analytics-pulse.svg" width="100%" alt="Telemetry Pulse Graph" />
+</p>
+
+<!-- ==================== EXPERIENCE TIMELINE ==================== -->
+## ⚔️ Experience Timeline
 
 <details open>
-<summary><b>⌁ OPEN THE CONSOLE — WHO IS RITOJA?</b></summary>
-
-```text
-┌─ CHROMA / IDENTITY CONSOLE ──────────────────────────────┐
-│  operator  : Ritoja Poddar                              │
-│  current   : Associate, Genpact                         │
-│  focus     : Data Analytics · Business Intelligence      │
-│  foundation: Computer Science, KIIT University          │
-│  objective : turn complex information into clear action │
-│  principle : less noise. more signal.                    │
-└─────────────────────────────────────────────────────────┘
-```
-
-I'm a Computer Science graduate interested in the space where data, business questions and technology meet. My experience spans data analytics, business operations and software development. I enjoy investigating patterns, building useful tools and translating technical work into practical outcomes.
-
+<summary><b>🔴 Genpact — Associate (Trust & Safety Analytics)</b> | <i>Oct 2025 – Present · Hyderabad</i></summary>
+<ul>
+  <li>Analyze user-generated content against complex policy frameworks with high accuracy, speed, and analytical judgment.</li>
+  <li>Participate in calibration reviews and adapt rapidly to policy updates in a metrics-driven environment.</li>
+</ul>
 </details>
 
----
+<details>
+<summary><b>⚫ LTIMindtree — Graduate Engineer Trainee (Java Full Stack)</b> | <i>May 2025 – Jul 2025 · Bhubaneswar</i></summary>
+<ul>
+  <li>Built strong foundations in Core Java (OOP, Collections, Multithreading, JDBC), SQL, and Spring MVC architecture.</li>
+</ul>
+</details>
 
-## ◉ SIGNAL MAP / THE TOOLKIT
+<details>
+<summary><b>🔴 VOIS — Data Analytics Intern</b> | <i>Oct 2024 – Dec 2024 · Bhubaneswar</i></summary>
+<ul>
+  <li>Cleaned and analyzed large telecom/operational datasets using <b>Python (Pandas, NumPy)</b>, <b>SQL</b>, and <b>Advanced Excel</b>.</li>
+  <li>Built interactive <b>Power BI</b> dashboards with optimized data models and DAX measures to track KPIs and automate reports.</li>
+</ul>
+</details>
 
-| DATA & BI | SOFTWARE & DEVELOPMENT | AI / CLOUD / TOOLS |
-|:--|:--|:--|
-| Python · SQL | Java · JavaScript | TensorFlow |
-| Pandas · NumPy | React · Django | AWS · Azure |
-| Power BI · DAX · Excel | Spring · JDBC | Git · GitHub |
-| Seaborn | HTML · CSS | Generative AI |
+<details>
+<summary><b>⚫ HighRadius — Sales & Marketing Intern</b> | <i>May 2024 – Jun 2024 · Bhubaneswar</i></summary>
+<ul>
+  <li>Conducted B2B market research, competitor analysis, CRM data tracking, and campaign performance analysis using Excel.</li>
+</ul>
+</details>
+
+<!-- ==================== TECH ARSENAL ==================== -->
+## 🛠️ Tech Arsenal
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0b0b0e?style=for-the-badge&logo=python&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/SQL-0b0b0e?style=for-the-badge&logo=postgresql&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/Power%20BI-0b0b0e?style=for-the-badge&logo=powerbi&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/Excel-0b0b0e?style=for-the-badge&logo=microsoftexcel&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/Pandas-0b0b0e?style=for-the-badge&logo=pandas&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/NumPy-0b0b0e?style=for-the-badge&logo=numpy&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/Java-0b0b0e?style=for-the-badge&logo=openjdk&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/React-0b0b0e?style=for-the-badge&logo=react&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/TypeScript-0b0b0e?style=for-the-badge&logo=typescript&logoColor=ff1744"/>
+  <img src="https://img.shields.io/badge/Git-0b0b0e?style=for-the-badge&logo=git&logoColor=ff1744"/>
+</p>
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+## 🚀 Featured Projects
+
+| Project | Domain | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Thyroid Classification Project** | Machine Learning / Healthcare | Python, Scikit-learn, Data Prep | [View Repo](https://github.com/RITOJAPODDAR/Thyroid_Classification_Project) |
+| **Interactive Sales Analytics Dashboard** | Business Intelligence | Analytics, KPIs, Visualization | [View Repo](https://github.com/RITOJAPODDAR/interactive-sales-analytics-dashboard) |
+| **Quantum Threat Analysis** | Cybersecurity / Publication | STRIDE, PASTA, TLS/IPsec/DNSSEC | [View Repo](https://github.com/RITOJAPODDAR/Quantum-Threat-Analysis) |
+| **Superstore Data Analytics** | Exploratory Data Analysis | Python, SQL, Insights | [View Repo](https://github.com/RITOJAPODDAR/DATA-ANALYTICS-ON-SUPERSTORE-DATA) |
+| **Message Notification Router AI** | AI / Automation | Python, Routing Logic | [View Repo](https://github.com/RITOJAPODDAR/Message-Notification-Router-AI) |
+| **TieBreaker** | Software / Web | Full-Stack | [View Repo](https://github.com/RITOJAPODDAR/TieBreaker) |
+
+<!-- Animated Ninja Shuriken Divider -->
+<p align="center">
+  <img src="./assets/cyber-ninja-divider.svg" width="100%" alt="Animated Shuriken Divider" />
+</p>
+
+<!-- ==================== LIVE CHARTS & ANALYTICS ==================== -->
+## 📊 Live Stats & Charts
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,django,spring,mysql,html,css,git,github,aws,azure,tensorflow&theme=dark" alt="Technology icons">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RITOJAPODDAR&show_icons=true&bg_color=0b0b0e&title_color=ff1744&text_color=e6edf3&icon_color=ff1744&border_color=ff1744&border_radius=10" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RITOJAPODDAR&layout=compact&bg_color=0b0b0e&title_color=ff1744&text_color=e6edf3&border_color=ff1744&border_radius=10" alt="Top Languages" />
 </div>
 
----
-
-## ◈ PROJECT LAB / EXPLORE THE BUILDS
-
-*Eight repositories. Different problem spaces. One curious mind.*
-
-### 01 / DATA INTELLIGENCE
-
-<details>
-<summary><b>▸ Interactive Sales Analytics Dashboard</b> — Business Intelligence</summary>
-
-An interactive sales analytics project focused on turning business data into a dashboard experience.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/interactive-sales-analytics-dashboard)
-
-</details>
-
-<details>
-<summary><b>▸ Data Analytics on Superstore Data</b> — Exploratory & Business Analytics</summary>
-
-A data analytics project exploring the Superstore dataset to uncover patterns and business insights.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/DATA-ANALYTICS-ON-SUPERSTORE-DATA)
-
-</details>
-
-### 02 / AI, MACHINE LEARNING & ALGORITHMS
-
-<details>
-<summary><b>▸ Message Notification Router AI</b> — Applied AI</summary>
-
-An AI-focused message notification routing project.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/Message-Notification-Router-AI)
-
-</details>
-
-<details>
-<summary><b>▸ Thyroid Classification Project</b> — Machine Learning</summary>
-
-A thyroid classification project using a machine learning / deep learning approach.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/Thyroid_Classification_Project)
-
-</details>
-
-<details>
-<summary><b>▸ AI-Powered Snake Game</b> — Search & Decision Algorithms</summary>
-
-A Snake Game implementation exploring BFS, DFS and Greedy Algorithm strategies.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/AI--Powered-Snake-Game-using-BFS-DFS-Greedy-Algorithm)
-
-</details>
-
-### 03 / SOFTWARE & WEB
-
-<details>
-<summary><b>▸ TieBreaker</b> — Application Development</summary>
-
-A software project focused on the TieBreaker application.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/TieBreaker)
-
-</details>
-
-<details>
-<summary><b>▸ Responsively App</b> — Web / Application Development</summary>
-
-A project in the web and application development space.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/responsively-app)
-
-</details>
-
-### 04 / SECURITY RESEARCH
-
-<details>
-<summary><b>▸ Quantum Threat Analysis</b> — Cybersecurity Research</summary>
-
-Security research exploring protocol threats and structured threat-modelling approaches.
-
-[↗ Open repository](https://github.com/RITOJAPODDAR/Quantum-Threat-Analysis)
-
-</details>
-
----
-
-## ⌘ EXPERIENCE TRACE
-
-My professional experience spans data analytics, business operations, software engineering training and Trust & Safety operations — giving me a cross-functional perspective on technology and decision-making.
-
----
-
-## ⟡ LIVE REPOSITORY TELEMETRY
+<br/>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RITOJAPODDAR&show_icons=true&hide_border=true&bg_color=0B1415&title_color=55D6B2&text_color=E8F2EF&icon_color=FF6876&include_all_commits=true" height="165" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RITOJAPODDAR&layout=compact&hide_border=true&bg_color=0B1415&title_color=55D6B2&text_color=E8F2EF" height="165" alt="Most used languages">
-
-<img src="https://streak-stats.demolab.com?user=RITOJAPODDAR&theme=transparent&hide_border=true&ring=55D6B2&fire=FF6876&currStreakLabel=55D6B2&sideLabels=9AB7AE&dates=82958F" width="90%" alt="GitHub contribution streak">
-
+  <img src="https://streak-stats.demolab.com/?user=RITOJAPODDAR&background=0b0b0e&border=ff1744&stroke=ff1744&ring=ff1744&fire=ff1744&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff1744&sideLabels=ff1744&dates=8b949e&border_radius=10" alt="GitHub Streak" />
 </div>
 
-### CONTRIBUTION SERPENT
-
-After enabling the workflow in this repository, this animation will be generated from your actual GitHub contribution history:
+<br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/RITOJAPODDAR/RITOJAPODDAR/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake generated by GitHub Actions">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RITOJAPODDAR&bg_color=0b0b0e&color=ff1744&line=ff1744&point=ffffff&area=true&area_color=8b0000&hide_border=false&border_color=ff1744" alt="Contribution Activity Graph" />
 </div>
 
----
-
-## ⌁ CURRENT TRANSMISSION
-
-- Deepening my practice in Data Analytics and Business Intelligence.
-- Exploring advanced SQL, Python workflows and data storytelling.
-- Building a stronger bridge between technical work and business needs.
+<br/>
 
 <div align="center">
+  <img src="https://leetcard.jacoblin.cool/RITOJA_PODDAR?theme=dark&font=Fira%20Code&ext=heatmap&border=2&radius=10" alt="LeetCode Stats" />
+</div>
 
-<img src="assets/chroma-footer.svg" width="100%" alt="Less noise. More signal.">
-
-**LESS NOISE. MORE SIGNAL.**
-
+<!-- ==================== FOOTER WAVE ==================== -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1744,55:8b0000,100:000000&height=120&section=footer" alt="Footer Wave"/>
 </div>
